@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    height: 100vh;
+    background: linear-gradient(150deg, #00c6ff, #0072ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .container {
+    width: 100%;
+    max-width: 450px;
+  }
+  
+  .card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  }
+  
+  h1 {
+    margin-bottom: 20px;
+  }
+  
+  .search {
+    display: flex;
+    gap: 5px;
+  }
+  
+  .search input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+  }
+  
+  .search button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background: #ff7e5f;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .search button:hover {
+    background: #ff5733;
+  }
+  
+  .weather-box {
+    margin-top: 20px;
+  }
+  
+  .weather-box img {
+    width: 80px;
+  }
+  
+  .temp {
+    font-size: 40px;
+    font-weight: bold;
+  }
+  
+  .desc {
+    font-size: 18px;
+    text-transform: capitalize;
+  }
+  
+  .city {
+    font-size: 22px;
+    margin-top: 10px;
+  }
